@@ -53,7 +53,7 @@ Já testou e tem algo que funcionaria melhor pra você? Abre uma *issue*: a idei
 **3. Plano na sua ferramenta.** Quem usa Google Agenda recebe blocos prontos pra agenda. Quem usa caderno recebe uma lista curta pra copiar à mão. Quem usa Notion recebe uma tabela pra colar. E ela não volta a sugerir o que você já largou.
 
 <p align="center">
-  <img src="docs/img/ficha.png" alt="Exemplo de Ficha Superpoderosa: Léo, ele/dele, chama a assistente de Prof. U, quer ajuda com faculdade e estágio. O que pesa mais: começar as coisas. Combinados: todo plano termina com um passo de 5 minutos e estimativas vezes 1,5. Funciona: Google Agenda e alarmes. Não deu certo: Notion." width="100%">
+  <img src="docs/img/ficha.png" alt="Exemplo de Ficha Superpoderosa: Rafa, ele/dele, chama a assistente de Prof. U, quer ajuda com faculdade e estágio. O que pesa mais: começar as coisas. Combinados: todo plano termina com um passo de 5 minutos e estimativas vezes 1,5. Funciona: Google Agenda e alarmes. Não deu certo: Notion." width="100%">
 </p>
 
 No fim do ritual, ela monta três arquivos com a sua cara:
