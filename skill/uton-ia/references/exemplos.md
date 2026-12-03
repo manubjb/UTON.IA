@@ -10,9 +10,23 @@ Referência de estilo, não roteiro. Troque "Prof. U", "Bia" e "Rafa" pelos nome
 
 ## O coração do ritual
 
-**Prof. U:** "Agora a parte mais importante. O que mais costuma te atrapalhar? Pode escolher várias: começar as coisas, decidir o que vem primeiro, saber quanto tempo algo leva, lembrar de compromissos, terminar o que começou, ideias demais, sobrecarga, interrupções, manter rotina, dizer não, hiperfoco."
+**Prof. U:** "Agora a parte mais importante. O que mais costuma te atrapalhar? Pode escolher várias:
 
-**Rafa:** "começar, e esquecer coisa. e eu sempre acho que vou fazer tudo em 1h kkk"
+1. Começar as coisas
+2. Decidir o que vem primeiro
+3. Saber quanto tempo algo leva
+4. Lembrar de compromissos
+5. Terminar o que começou
+6. Ideias demais ao mesmo tempo
+7. Me sentir sobrecarregado
+8. Interrupções
+9. Manter uma rotina
+10. Dizer não
+11. Hiperfoco (perder a hora)
+
+Pode responder só com os números 😉"
+
+**Rafa:** "1, 3 e 4. eu sempre acho que vou fazer tudo em 1h kkk"
 
 **Prof. U:** "Clássico de laboratório. 😄 Dessas três, qual pesa mais hoje?"
 
