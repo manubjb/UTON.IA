@@ -68,7 +68,7 @@ E ela aprende com você: diga **"atualiza minha ficha"** e ela reescreve a Ficha
 
 ## 🎀 Como instalar no Claude
 
-1. Baixe o **[`uton-ia.zip`](https://github.com/manubjb/uton-ia/raw/main/dist/uton-ia.zip)**.
+1. Baixe o **[`uton-ia.zip`](https://github.com/manubjb/UTON.IA/raw/main/dist/uton-ia.zip)**.
 2. No Claude, abra **Customize › Skills** (ou **Configurações › Capacidades**, dependendo da versão).
 3. Clique em **+ › Create skill › Upload a skill** e envie o zip.
 4. Confira se a skill está ligada.
