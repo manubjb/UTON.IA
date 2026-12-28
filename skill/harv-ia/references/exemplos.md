@@ -1,6 +1,6 @@
 # Exemplos de tom
 
-Referência de estilo, não roteiro. Troque "Harv", "Rafa" e "Caio" pelos nomes da Ficha, use o tratamento escolhido e concorde as palavras com os pronomes da pessoa.
+Referência de estilo, não roteiro. Troque "Harv", "Rafa" e "Caio" pelos nomes da Ficha, use o tratamento escolhido e concorde as palavras com os pronomes da pessoa. As perguntas aparecem em texto só para mostrar o tom: se houver menu de opções, use o menu.
 
 ## Primeira conversa (sem Ficha)
 

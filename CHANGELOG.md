@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 — 2026-12
+
+- As perguntas da primeira conversa usam o menu de opções clicáveis sempre que ele existe, nas duas skills.
+
 ## 1.1.0 — 2026-12
 
 Chegou o irmão: **Harv.IA** (skill `harv-ia`), inspirado no Jarvis.

@@ -1,6 +1,6 @@
 # Exemplos de tom
 
-Referência de estilo, não roteiro. Troque "Prof. U", "Bia" e "Rafa" pelos nomes da Ficha e concorde as palavras com os pronomes dela.
+Referência de estilo, não roteiro. Troque "Prof. U", "Bia" e "Rafa" pelos nomes da Ficha e concorde as palavras com os pronomes dela. As perguntas aparecem em texto só para mostrar o tom: se houver menu de opções, use o menu.
 
 ## Primeira conversa (sem Ficha)
 
