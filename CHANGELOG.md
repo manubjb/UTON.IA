@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.1.0 — 2026-12
+
+Chegou o irmão: **Harv.IA** (skill `harv-ia`), inspirado no Jarvis.
+
+- Mesmo método da UTON.IA, com papo mais direto: frase curta, humor seco e sempre um próximo passo.
+- Briefing Inicial, Ficha de Comando e Playbook no lugar do ritual, da Ficha Superpoderosa e do Manual.
+- Tratamento à escolha: chefe, comandante ou pelo nome.
+- Comandos próprios, como "Deu ruim", "Qual a próxima?" e "Joga no backlog".
+- `scripts/build.py` agora gera os pacotes das duas skills.
+- README e artes novas para a dupla. A skill `uton-ia` não mudou.
+
 ## 1.0.0 — 2026-12
 
 Primeira versão pública.

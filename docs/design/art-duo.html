@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Fredoka;font-weight:500;src:url(../fonts/fredoka-latin-500-normal.woff2)}
+@font-face{font-family:Fredoka;font-weight:600;src:url(../fonts/fredoka-latin-600-normal.woff2)}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-latin-700-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:400;src:url(../fonts/poppins-latin-400-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:500;src:url(../fonts/poppins-latin-500-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:600;src:url(../fonts/poppins-latin-600-normal.woff2)}
+@font-face{font-family:Poppins;font-weight:700;src:url(../fonts/poppins-latin-700-normal.woff2)}
+:root{
+  --pink:#ff5fa2; --pink-l:#ffe1ee; --pink-m:#ffb3d1; --bg:#fff8fb; --ink:#2a1a33;
+  --blue:#3fb6f0; --blue-l:#ddf3ff; --blue-d:#1c93cf; --green:#5fcb3c; --green-l:#e3f8d8; --green-d:#3e9a22;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#ccc;font-family:Poppins,sans-serif;color:var(--ink);padding:40px;display:flex;flex-direction:column;gap:40px;align-items:flex-start}
+.art{position:relative;overflow:hidden;border-radius:28px}
+.dots{background-color:var(--bg);background-image:radial-gradient(#ecd3df 2px,transparent 2.2px);background-size:26px 26px}
+.pinkdots{background-color:var(--pink);background-image:radial-gradient(rgba(255,255,255,.18) 2.2px,transparent 2.6px);background-size:30px 30px}
+.stripe{position:absolute;left:0;right:0;bottom:0;height:14px;display:flex}
+.stripe i{flex:1}
+.stripe i:nth-child(1){background:var(--pink-m)} .stripe i:nth-child(2){background:var(--blue)} .stripe i:nth-child(3){background:var(--green)}
+.pill{display:inline-block;background:#fff;color:var(--pink);border:3px solid var(--ink);border-radius:999px;font:600 22px Fredoka;padding:6px 20px;box-shadow:4px 4px 0 var(--ink)}
+.title{font:700 150px/0.95 Fredoka;color:#fff;letter-spacing:1px;text-shadow:6px 6px 0 var(--ink)}
+.title .dot{color:var(--ink);text-shadow:none}
+.sub{font:500 25px/1.5 Poppins;color:#fff;max-width:640px}
+.card{background:#fff;border:3.5px solid var(--ink);border-radius:26px;box-shadow:8px 8px 0 var(--ink)}
+.h2{font:700 54px Fredoka;color:var(--pink);display:flex;align-items:center;gap:16px}
+.chip{display:inline-block;font:600 17px Poppins;border:2.5px solid var(--ink);border-radius:999px;padding:4px 14px;margin:0 6px 8px 0;background:#fff}
+svg{display:block}
+
+/* ---------- dupla UTON.IA + Harv.IA ---------- */
+:root{--h:#5fcb3c;--h-l:#e3f8d8;--h-d:#2f7d18;--amber:#ffb224;--amber-l:#fff0cf}
+.grid{background-color:var(--h);background-image:linear-gradient(rgba(255,255,255,.17) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.17) 2px,transparent 2px);background-size:40px 40px}
+.paper{background-color:#f8fcf6;background-image:linear-gradient(#e6f2e0 2px,transparent 2px),linear-gradient(90deg,#e6f2e0 2px,transparent 2px);background-size:40px 40px}
+.a{position:absolute}
+.duo{display:flex;width:1280px}
+.half{position:relative;width:640px;overflow:hidden}
+.half .txt{position:absolute;top:52px}
+.half.l .txt{left:56px}.half.r .txt{right:56px;text-align:right}
+.half .title{font-size:96px;line-height:1;text-shadow:5px 5px 0 var(--ink);margin-top:22px;white-space:nowrap}
+.half .sub{font-size:23px;width:330px;margin-top:20px}
+.half.r .sub{margin-left:auto;color:var(--ink);font-weight:600}
+.half.r .stripe i:nth-child(1){background:#b9ec9f}.half.r .stripe i:nth-child(2){background:var(--amber)}.half.r .stripe i:nth-child(3){background:#2f8f1a}
+.kern{letter-spacing:9px}
+.num{width:46px;height:46px;border-radius:50%;border:3px solid var(--ink);color:#fff;font:700 26px Fredoka;display:grid;place-items:center}
+.ch{border-bottom:3.5px solid var(--ink);padding:18px 24px;display:flex;align-items:center;gap:14px;font:700 26px/1.1 Fredoka}
+.cb{padding:20px 24px;font:500 18px/1.45 Poppins}.cb p{margin-bottom:16px}
+</style>
+</head>
+<body>
+
+<!-- ===================== MASCOTE (símbolo reutilizável) ===================== -->
+<svg width="0" height="0" style="position:absolute">
+  <defs>
+    <clipPath id="bodyclip"><path d="M98 98 L44 214 Q36 238 62 242 H178 Q204 238 196 214 L142 98 Z"/></clipPath>
+    <symbol id="flask" viewBox="0 0 250 270">
+      <!-- sombra -->
+      <g transform="translate(8 8)" fill="#2a1a33">
+        <path d="M98 98 L44 214 Q36 238 62 242 H178 Q204 238 196 214 L142 98 Z"/>
+        <rect x="96" y="40" width="48" height="64"/>
+        <rect x="84" y="24" width="72" height="22" rx="11"/>
+      </g>
+      <!-- vidro -->
+      <path d="M98 98 L44 214 Q36 238 62 242 H178 Q204 238 196 214 L142 98 Z" fill="#fff"/>
+      <rect x="96" y="40" width="48" height="64" fill="#fff"/>
+      <!-- líquido -->
+      <g clip-path="url(#bodyclip)">
+        <path d="M20 160 Q50 146 80 160 T140 160 T200 160 T260 160 V260 H20 Z" fill="#ff5fa2"/>
+        <path d="M20 160 Q50 146 80 160 T140 160 T200 160 T260 160" fill="none" stroke="#2a1a33" stroke-width="5"/>
+        <circle cx="70" cy="222" r="7" fill="#ffb3d1"/><circle cx="168" cy="196" r="5" fill="#ffb3d1"/>
+      </g>
+      <!-- contorno -->
+      <path d="M98 98 L44 214 Q36 238 62 242 H178 Q204 238 196 214 L142 98 V46 M98 98 V46" fill="none" stroke="#2a1a33" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+      <rect x="84" y="24" width="72" height="22" rx="11" fill="#ffb3d1" stroke="#2a1a33" stroke-width="7"/>
+      <!-- brilho -->
+      <path d="M86 132 L66 176" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+      <path d="M110 56 V84" stroke="#ddf3ff" stroke-width="7" stroke-linecap="round"/>
+      <!-- rostinho -->
+      <ellipse cx="102" cy="192" rx="9" ry="11" fill="#2a1a33"/><ellipse cx="146" cy="192" rx="9" ry="11" fill="#2a1a33"/>
+      <circle cx="105" cy="188" r="3.4" fill="#fff"/><circle cx="149" cy="188" r="3.4" fill="#fff"/>
+      <ellipse cx="84" cy="210" rx="11" ry="6.5" fill="#ffe1ee"/><ellipse cx="164" cy="210" rx="11" ry="6.5" fill="#ffe1ee"/>
+      <path d="M114 208 Q124 220 134 208" fill="none" stroke="#2a1a33" stroke-width="5.5" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 40 36">
+      <path d="M20 34 C6 24 2 16 2 10.5 C2 5 6 2 11 2 C15 2 18 4.5 20 8 C22 4.5 25 2 29 2 C34 2 38 5 38 10.5 C38 16 34 24 20 34 Z" fill="#ff5fa2" stroke="#2a1a33" stroke-width="3.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="heartw" viewBox="0 0 40 36">
+      <path d="M20 34 C6 24 2 16 2 10.5 C2 5 6 2 11 2 C15 2 18 4.5 20 8 C22 4.5 25 2 29 2 C34 2 38 5 38 10.5 C38 16 34 24 20 34 Z" fill="#fff" stroke="#2a1a33" stroke-width="3.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="star" viewBox="0 0 40 40">
+      <path d="M20 3 L24.5 14.5 L37 15.5 L27.5 23.5 L30.5 36 L20 29 L9.5 36 L12.5 23.5 L3 15.5 L15.5 14.5 Z" fill="#fff" stroke="#2a1a33" stroke-width="3.5" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="bubble" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="45" stroke="#2a1a33" stroke-width="5"/>
+      <ellipse cx="34" cy="32" rx="12" ry="8" fill="#fff" opacity=".85" transform="rotate(-30 34 32)"/>
+    </symbol>
+  <symbol id="compass" viewBox="0 0 250 270">
+<g transform="translate(8 8)" fill="#2a1a33"><circle cx="125" cy="146" r="100"/><rect x="106" y="24" width="38" height="30" rx="8"/></g>
+<rect x="106" y="24" width="38" height="34" rx="8" fill="#ffb224" stroke="#2a1a33" stroke-width="7"/>
+<circle cx="125" cy="146" r="98" fill="#2f8f1a" stroke="#2a1a33" stroke-width="7"/>
+<circle cx="125" cy="146" r="84" fill="#fff" stroke="#2a1a33" stroke-width="5"/>
+<path d="M163.0 80.2 L166.0 75.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M190.8 108.0 L196.0 105.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M195.0 146.0 L207.0 146.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M190.8 184.0 L196.0 187.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M163.0 211.8 L166.0 217.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M125.0 216.0 L125.0 228.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M87.0 211.8 L84.0 217.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M59.2 184.0 L54.0 187.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M55.0 146.0 L43.0 146.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M59.2 108.0 L54.0 105.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/><path d="M87.0 80.2 L84.0 75.0" stroke="#2a1a33" stroke-width="5" stroke-linecap="round"/>
+<path d="M125 66 L136 88 H114 Z" fill="#ffb224" stroke="#2a1a33" stroke-width="4.5" stroke-linejoin="round"/>
+<ellipse cx="101" cy="138" rx="9" ry="11" fill="#2a1a33"/><ellipse cx="149" cy="138" rx="9" ry="11" fill="#2a1a33"/>
+<circle cx="104" cy="134" r="3.4" fill="#fff"/><circle cx="152" cy="134" r="3.4" fill="#fff"/>
+<path d="M89 120 L111 121" stroke="#2a1a33" stroke-width="6" stroke-linecap="round"/><path d="M139 114 Q150 107 161 113" fill="none" stroke="#2a1a33" stroke-width="6" stroke-linecap="round"/>
+<path d="M112 160 Q128 169 142 156" fill="none" stroke="#2a1a33" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M117 184 H133 L130 194 H120 Z" fill="#ffb224" stroke="#2a1a33" stroke-width="4.5" stroke-linejoin="round"/>
+<path d="M120 194 H130 L138 218 L125 232 L112 218 Z" fill="#ffb224" stroke="#2a1a33" stroke-width="4.5" stroke-linejoin="round"/>
+</symbol></defs>
+</svg>
+
+
+
+<!-- ===================== 1. BANNER: duas metades clicáveis ===================== -->
+<div class="duo">
+<div id="banner-uton" class="half l pinkdots" style="height:420px;border-radius:28px 0 0 28px">
+  <div class="txt"><span class="pill" style="color:#e83e87">com carinho</span><div class="title">UTON<span class="dot">.</span>IA</div><p class="sub">Seu laboratório de foco, com a paciência de quem já criou três meninas superpoderosas.</p></div>
+  <svg class="a" style="right:14px;top:172px" width="212" height="229"><use href="#flask" /></svg><svg class="a" style="right:30px;top:98px" width="56" height="56"><use href="#bubble" fill="#3fb6f0"/></svg><svg class="a" style="right:96px;top:62px" width="38" height="38"><use href="#bubble" fill="#5fcb3c"/></svg><svg class="a" style="right:44px;top:44px" width="34" height="31"><use href="#heartw" /></svg><div class="stripe"><i></i><i></i><i></i></div>
+</div>
+<div id="banner-harv" class="half r grid" style="height:420px;border-radius:0 28px 28px 0">
+  <div class="txt"><span class="pill" style="color:var(--h-d)">papo reto</span><div class="title">HA<span class="kern">R</span>V<span class="dot">.</span>IA</div><p class="sub">Seu mestre de foco. Uma coisa por vez, que no final tudo desembola.</p></div>
+  <svg class="a" style="left:14px;top:172px" width="212" height="229"><use href="#compass" /></svg><svg class="a" style="left:40px;top:70px" width="36" height="36"><use href="#star" /></svg><svg class="a" style="left:92px;top:100px" width="72" height="54" viewBox="-6 -5 72 54"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#2a1a33" stroke-width="14"><path d="M4 40 L22 22 L34 31 L54 8"/><path d="M40 6 H55 V21"/></g><g stroke="#fff" stroke-width="7"><path d="M4 40 L22 22 L34 31 L54 8"/><path d="M40 6 H55 V21"/></g></g></svg><div class="stripe"><i></i><i></i><i></i></div>
+</div>
+</div>
+
+<!-- ===================== 2. COMO FUNCIONA (HARV) ===================== -->
+<div id="como-funciona-harv" class="art paper" style="width:1280px;height:590px">
+  <div class="h2 a" style="left:64px;top:44px;color:var(--h-d)"><svg width="54" height="58"><use href="#compass"/></svg>Como funciona</div>
+  <p class="a" style="left:66px;top:122px;font:500 21px Poppins;color:#4f6048">Um briefing rápido e pronto: cada plano já sai do seu jeito.</p>
+  <div class="a" style="left:64px;top:186px;display:flex;gap:56px">
+  <div class="card" style="width:346px;height:352px;overflow:hidden"><div class="ch" style="background:var(--h-l)"><div class="num" style="background:var(--h)">1</div><div>Briefing<br>inicial</div></div><div class="cb"><p>7 perguntas rápidas, <b>uma por vez</b>. Todas puláveis.</p><span class="chip" style="background:var(--h-l)">como te chamo?</span><span class="chip" style="background:var(--h-l)">onde você mais trava?</span><span class="chip" style="background:var(--h-l)">o que já funciona?</span></div></div>
+  <div class="card" style="width:346px;height:352px;overflow:hidden"><div class="ch" style="background:var(--amber-l)"><div class="num" style="background:var(--amber)">2</div><div>Combinados<br>do seu jeito</div></div><div class="cb"><p>Cada trava vira um <b>acordo concreto</b>.</p><span class="chip" style="background:var(--amber-l)">começar → passo de 5 min</span><span class="chip" style="background:var(--amber-l)">otimista → tempo × 1,5</span></div></div>
+  <div class="card" style="width:346px;height:352px;overflow:hidden"><div class="ch" style="background:var(--blue-l)"><div class="num" style="background:var(--blue)">3</div><div>Plano na sua<br>ferramenta</div></div><div class="cb"><p>Ele <b>encaixa no que você já usa</b>, em vez de trocar.</p><span class="chip" style="background:var(--blue-l)">Google Agenda</span><span class="chip" style="background:var(--blue-l)">Notion</span><span class="chip" style="background:var(--blue-l)">Todoist</span><span class="chip" style="background:var(--blue-l)">papel</span></div></div>
+  </div>
+  <svg class="a" style="left:418px;top:342px" width="44" height="40"><path d="M4 20 H34 M22 8 L36 20 L22 32" fill="none" stroke="#2a1a33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><svg class="a" style="left:820px;top:342px" width="44" height="40"><path d="M4 20 H34 M22 8 L36 20 L22 32" fill="none" stroke="#2a1a33" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <svg class="a" style="right:40px;top:40px" width="40" height="40"><use href="#star" /></svg><svg class="a" style="right:92px;top:62px" width="64.8" height="48.6" viewBox="-6 -5 72 54"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#2a1a33" stroke-width="14"><path d="M4 40 L22 22 L34 31 L54 8"/><path d="M40 6 H55 V21"/></g><g stroke="#fff" stroke-width="7"><path d="M4 40 L22 22 L34 31 L54 8"/><path d="M40 6 H55 V21"/></g></g></svg>
+</div>
+
+<!-- ===================== 3. FICHA DE COMANDO ===================== -->
+<div id="ficha-harv" class="art paper" style="width:1280px;height:640px">
+  <div class="a" style="left:70px;top:84px;width:480px">
+    <div class="h2" style="font-size:50px;line-height:1.05;color:var(--h-d)">A sua Ficha<br>de Comando</div>
+    <p style="font:500 20px/1.6 Poppins;margin-top:22px;color:#3d4a38">No fim do briefing, o Harv monta uma ficha com o seu jeito de trabalhar. Você cola nas preferências da conta e ele te reconhece em qualquer conversa.</p>
+    <div style="margin-top:26px;display:flex;flex-direction:column;gap:14px;font:600 19px Poppins">
+      <div style="display:flex;gap:12px;align-items:center"><svg width="30" height="32"><use href="#compass"/></svg><span>Evolui com você: <span style="color:var(--h-d)">"atualiza minha ficha"</span></span></div>
+      <div style="display:flex;gap:12px;align-items:center"><svg width="30" height="30"><use href="#star"/></svg>É sua: edita ou apaga quando quiser</div>
+    </div>
+  </div>
+  <div class="a" style="left:640px;top:62px;transform:rotate(-1.5deg)">
+    <div class="a" style="left:215px;top:-20px;width:130px;height:40px;background:var(--amber);border:3.5px solid var(--ink);border-radius:12px;z-index:2"></div>
+    <div class="card" style="width:560px;padding:38px 36px 30px">
+      <div style="font:700 30px Fredoka;color:var(--h-d);letter-spacing:.5px">FICHA DE COMANDO</div>
+      <div style="font:500 14px Poppins;color:#7d8a78;margin:2px 0 16px">exemplo · atualizada em 28/12</div>
+      <div style="font:500 18px/1.75 Poppins"><div><b>Nome:</b> Caio · ele/dele</div><div><b>Me trate por:</b> comandante</div><div><b>Foco principal:</b> trabalho e estudos</div></div>
+      <div style="margin:16px 0;padding:14px 18px;background:var(--h-l);border:2.5px solid var(--ink);border-radius:16px;font:500 17px/1.6 Poppins"><div><b>Resolver primeiro:</b> dar o primeiro passo</div><div><b>Combinados:</b> todo plano termina com um passo de 5 min · estimativas × 1,5</div></div>
+      <div style="display:flex;gap:12px;font:500 16px/1.5 Poppins"><div style="flex:1;padding:12px 16px;background:var(--amber-l);border:2.5px solid var(--ink);border-radius:16px"><b>Funciona:</b><br>Google Agenda, alarmes</div><div style="flex:1;padding:12px 16px;background:var(--blue-l);border:2.5px solid var(--ink);border-radius:16px"><b>Já larguei:</b><br>Notion</div></div>
+    </div>
+  </div>
+  <svg class="a" style="right:36px;bottom:30px" width="44" height="44"><use href="#star" /></svg>
+</div>
+
+<!-- ===================== 4. RODAPÉ DA DUPLA ===================== -->
+<div id="rodape-duo" class="art duo" style="height:200px">
+  <div class="half l pinkdots"><div class="a" style="left:56px;top:50px"><div style="font:700 34px Fredoka;color:#fff;text-shadow:4px 4px 0 var(--ink)">Uma tarefa de cada vez.</div><div style="font:500 18px Poppins;color:#fff;margin-top:12px">Feito no laboratório da Manu · @manubjb</div></div><svg class="a" style="right:10px;top:30px" width="126" height="136"><use href="#flask" /></svg><div class="stripe"><i></i><i></i><i></i></div></div>
+  <div class="half r grid"><div class="a" style="right:56px;top:50px;text-align:right"><div style="font:700 34px Fredoka;color:#fff;text-shadow:4px 4px 0 var(--ink)">No final tudo desembola.</div><div style="font:600 18px Poppins;margin-top:12px">Escolhe o seu e bora.</div></div><svg class="a" style="left:10px;top:30px" width="126" height="136"><use href="#compass" /></svg><div class="stripe"><i></i><i></i><i></i></div></div>
+</div>
+
+<!-- ===================== 5. SOCIAL PREVIEW DA DUPLA 1280x640 ===================== -->
+<div id="social-duo" class="art duo" style="height:640px;border-radius:0">
+  <div class="half l pinkdots"><div class="txt" style="top:72px"><span class="pill" style="color:#e83e87">com carinho</span><div class="title" style="font-size:112px">UTON<span class="dot">.</span>IA</div><p class="sub" style="font-size:26px;width:480px">Seu laboratório de foco.</p></div><svg class="a" style="right:22px;top:312px" width="262" height="283"><use href="#flask" /></svg><svg class="a" style="left:84px;top:400px" width="72" height="72"><use href="#bubble" fill="#3fb6f0"/></svg><svg class="a" style="left:178px;top:366px" width="50" height="50"><use href="#bubble" fill="#5fcb3c"/></svg><svg class="a" style="left:196px;top:454px" width="42" height="42"><use href="#bubble" fill="#ffb3d1"/></svg><svg class="a" style="left:262px;top:404px" width="46" height="42"><use href="#heartw" /></svg><div class="stripe"><i></i><i></i><i></i></div></div>
+  <div class="half r grid"><div class="txt" style="top:72px"><span class="pill" style="color:var(--h-d)">papo reto</span><div class="title" style="font-size:112px">HA<span class="kern">R</span>V<span class="dot">.</span>IA</div><p class="sub" style="font-size:26px;width:480px">Seu mestre de foco.</p></div><svg class="a" style="left:22px;top:312px" width="262" height="283"><use href="#compass" /></svg><svg class="a" style="right:170px;top:376px" width="108.0" height="81.0" viewBox="-6 -5 72 54"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><g stroke="#2a1a33" stroke-width="14"><path d="M4 40 L22 22 L34 31 L54 8"/><path d="M40 6 H55 V21"/></g><g stroke="#fff" stroke-width="7"><path d="M4 40 L22 22 L34 31 L54 8"/><path d="M40 6 H55 V21"/></g></g></svg><svg class="a" style="right:88px;top:440px" width="50" height="50"><use href="#star" /></svg><div class="stripe"><i></i><i></i><i></i></div></div>
+</div>
+
+</body>
+</html>

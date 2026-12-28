@@ -9,3 +9,7 @@ Para gerar os PNGs de novo:
 3. Rode `python3 render.py art.html out`.
 
 Paleta: rosa `#ff5fa2` · rosa claro `#ffe1ee` · rosa médio `#ffb3d1` · fundo `#fff8fb` · tinta `#2a1a33` · azul `#3fb6f0` · verde `#5fcb3c`.
+
+## Artes da dupla
+
+`art-duo.html` tem as artes da dupla UTON.IA + Harv.IA. Com as mesmas fontes e o Playwright, elas são geradas, dentro de `docs/design`, com `python3 render-duo.py ../img`.
