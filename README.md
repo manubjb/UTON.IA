@@ -126,7 +126,7 @@ Não precisa decorar: ele entende as variações. Pra começar, diga: **"E aí, 
 
 <sub>Os nomes dos menus mudam de vez em quando. Se não encontrar, procure por "Skills".</sub>
 
-## 🌈 Em outras IAs
+## 🤖 Em outras IAs
 
 - **Ferramentas que aceitam skills** (padrão aberto Agent Skills): use a pasta [`skill/uton-ia`](skill/uton-ia) ou [`skill/harv-ia`](skill/harv-ia).
 - **ChatGPT, Gemini e outras:** use o arquivo da [UTON.IA](outras-ias/UTON-IA_para-outras-IAs.md) ou do [Harv.IA](outras-ias/HARV-IA_para-outras-IAs.md). Cole o texto como instruções de um GPT personalizado, de um Gem, de um projeto ou no começo de uma conversa nova.
